@@ -1,3 +1,10 @@
+> ⚠️ **Ce dépôt n'est plus maintenu / This repository is no longer maintained.**
+> L'analyse d'excitabilité fait désormais partie de la suite **Manzoni–Chavis Lab EPHYS Stats** (version 2.1.0), qui corrige notamment la fenêtre d'injection (lue dans le protocole du fichier ; une fenêtre fixe 100–600 ms surestimait τm quand l'échelon pClamp commence plus tard).
+> Excitability analysis is now part of the **Manzoni–Chavis Lab EPHYS Stats** suite (v2.1.0), which among other fixes reads the injection window from the file protocol (a fixed 100–600 ms window overestimated τm when the pClamp step starts later).
+> → https://github.com/OliManzoni/Manzoni_Chavis_Lab_EPHYS_Stats · https://chavis-manzoni-ephys.streamlit.app/ · DOI [10.5281/zenodo.24930271](https://doi.org/10.5281/zenodo.24930271)
+>
+> Le DOI de ce dépôt reste valable pour citer les analyses déjà publiées avec cette version. / This repository's DOI remains valid to cite analyses already published with this version.
+
 🇫🇷 Version Française
 
 pour nous citer:
@@ -231,3 +238,8 @@ The "Export Results" button generates two files:
 
     _Sweeps.csv: Detailed matrix per current step (Raw points for the f-I curve, fine kinetics of the 1st AP such as Amplitude, Half-Width, Rise, and Decay) ready to be imported into GraphPad Prism.
 
+
+
+## License
+
+MIT — see [LICENSE](LICENSE).
